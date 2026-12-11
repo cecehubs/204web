@@ -1,0 +1,90 @@
+/* prototype .portfolio-head / .portfolio-grid */
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: calc(48 * var(--px));
+  align-items: end;
+  padding: 64px var(--side-pad) calc(80 * var(--px));
+}
+
+.head h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 7vw, 112px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.meta {
+  justify-self: end;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: calc(13 * var(--px));
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: var(--mono-label);
+}
+
+.text {
+  max-width: 42ch;
+  margin-left: auto;
+}
+
+/* late prototype override (styles.css last line) */
+.hint {
+  font-size: calc(15 * var(--px));
+  letter-spacing: 0.16em;
+  color: var(--paper);
+}
+
+.lead {
+  margin-top: calc(8 * var(--px));
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: calc(8 * var(--px));
+  width: 100%;
+  margin-top: calc(24 * var(--px));
+}
+
+/* unselected pills: dimmer outline (the prototype's inline style also pinned the text
+   colour, which made hovered pills white-on-white) */
+.filters .off {
+  border-color: var(--line-pill);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(24 * var(--px));
+  padding: calc(48 * var(--px)) var(--side-pad) calc(120 * var(--px));
+}
+
+@media (max-width: 1080px) {
+  .head {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .meta {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .text {
+    margin-left: 0;
+  }
+
+  .filters {
+    justify-content: flex-start;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) { .head { padding-top: 40px; } }

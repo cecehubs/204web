@@ -1,0 +1,336 @@
+{
+  "content": [
+    {
+      "id": "branded",
+      "label": "Branded Campaigns",
+      "title": "Branded\nCampaigns",
+      "desc": "Ad spots, brand films\n& social content",
+      "img": "/media/svc-branded-a8c9eb.webp",
+      "lead": "Visual assets and narratives that express brand identity with clarity and impact — from single spots to sustained campaigns, produced with human direction, AI speed.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Ad spots",
+          "body": "Short-form brand films built for a single moment or launch"
+        },
+        {
+          "n": "02",
+          "label": "Campaign systems",
+          "body": "A visual language extended across multiple cuts, cities, or platforms"
+        },
+        {
+          "n": "03",
+          "label": "Product & fashion imagery",
+          "body": "Styled and directed by our team"
+        }
+      ],
+      "included": "Concept & creative direction · scriptwriting & storyboarding · AI-assisted production · full brand asset delivery",
+      "cta": "Bring this to your brand",
+      "aliases": [
+        "branded-work-campaigns"
+      ]
+    },
+    {
+      "id": "fashion",
+      "label": "Virtual Outfitting",
+      "title": "Virtual\nOutfitting",
+      "desc": "Virtual photoshoots, product\n& e-commerce imagery",
+      "img": "/media/svc-fashion-20b5c5.webp",
+      "lead": "Fashion and product photography, styled and directed by our team — your brand's own studio, without the studio.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Lookbooks & campaigns",
+          "body": "Full seasonal sets shot virtually from garment references"
+        },
+        {
+          "n": "02",
+          "label": "Product-only catalogue shoots",
+          "body": "Consistent angles and lighting across a full catalogue"
+        },
+        {
+          "n": "03",
+          "label": "Virtual try-on styling",
+          "body": "Garments styled and fitted on model or customer"
+        }
+      ],
+      "included": "Art direction & styling · model/character consistency across shoots · monthly or seasonal delivery · full usage rights",
+      "cta": "Style your next drop",
+      "reels": [
+        "/media/sd-fashion-1-5603d5.mp4"
+      ]
+    },
+    {
+      "id": "archival",
+      "label": "Archive Activation",
+      "slug": "archival-preservation",
+      "title": "Archive\nActivation",
+      "desc": "Research, restoration & new work\nfrom archival material",
+      "img": "/media/svc-archival2-216f60.webp",
+      "lead": "Restoration and enhancement of archival photos or footage through advanced AI methods — handled with the same care as the original.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Photo restoration",
+          "body": "Damage, fading and loss recovered without inventing history"
+        },
+        {
+          "n": "02",
+          "label": "Footage restoration & upscaling",
+          "body": "Resolution, frame rate and stability rebuilt for modern screens"
+        },
+        {
+          "n": "03",
+          "label": "Colourisation",
+          "body": "Period-accurate colour brought to black-and-white material"
+        }
+      ],
+      "included": "Damage & quality assessment · frame-by-frame restoration · format delivery for print or screen · archival-safe handling",
+      "cta": "Restore your archive",
+      "aliases": [
+        "digital-archival-preservation"
+      ]
+    },
+    {
+      "id": "immersive",
+      "label": "VFX & Mapping",
+      "title": "VFX &\nMapping",
+      "desc": "Screen-ready content for domes,\nfacades & multi-screen venues",
+      "img": "/media/svc-vfx-53a701.webp",
+      "lead": "We create visuals for 360° dome projections, stages, buildings and multi-screen venues, shaped to fit the surfaces they play on.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Building & facade mapping",
+          "body": "Content built to the geometry of the surface it lands on"
+        },
+        {
+          "n": "02",
+          "label": "Stage & set VFX",
+          "body": "Live and in-camera visuals for stages and sets"
+        },
+        {
+          "n": "03",
+          "label": "Environmental theming",
+          "body": "A single visual world extended across a whole venue"
+        },
+        {
+          "n": "04",
+          "label": "360° dome content",
+          "body": "Full-dome animation and immersive visuals designed for projection inside domes and planetariums"
+        }
+      ],
+      "included": "On-site technical scouting · custom visual content · projection/mapping hardware coordination · show programming",
+      "cta": "Map your space",
+      "reels": [
+        "/media/sd-vfx-1-d26281.mp4",
+        "/media/sd-vfx-2-dc367a.mp4"
+      ],
+      "aliases": [
+        "immersive-mapping"
+      ]
+    },
+    {
+      "id": "artistic",
+      "label": "Animation & Film",
+      "title": "Animation\n& Film",
+      "desc": "Character animation,\nmusic videos & stylised film",
+      "img": "/media/svc-animation-e6bcfd.webp",
+      "lead": "Character, motion, or abstract animation built to convey story, emotion, or concept — from a single scene to a full narrative.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Character animation",
+          "body": "Consistent characters carried across scenes"
+        },
+        {
+          "n": "02",
+          "label": "Music videos",
+          "body": "Performance and narrative cuts built around the track"
+        },
+        {
+          "n": "03",
+          "label": "Narrative short films",
+          "body": "Original stories, written and boarded before a frame exists"
+        }
+      ],
+      "included": "Concept & storyboarding · style development · full animation production · sound design coordination",
+      "cta": "Animate your story",
+      "aliases": [
+        "artistic-style-film"
+      ]
+    }
+  ],
+  "interactive": [
+    {
+      "id": "mirror",
+      "label": "Magic Mirror",
+      "title": "Magic\nMirror",
+      "desc": "See yourself transform\nin a live, responsive reflection",
+      "img": "/media/svc-mirror-b06889.webp",
+      "lead": "A real-time interactive system that transforms and places your audience at the center of the experience. Touch prompting, custom-trained styles, custom frames — controlled from the Mirror app.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Identity transformation",
+          "body": "Guests become alternate versions of themselves in real time"
+        },
+        {
+          "n": "02",
+          "label": "Living Paintings",
+          "body": "Participants step inside and animate iconic or branded artworks"
+        },
+        {
+          "n": "03",
+          "label": "Environment control",
+          "body": "Movement influences the surrounding visual environment"
+        },
+        {
+          "n": "04",
+          "label": "Game mode",
+          "body": "Interactive challenges layered into immersive worlds"
+        },
+        {
+          "n": "05",
+          "label": "Neurofeedback",
+          "body": "Brain activity drives responsive live visuals"
+        }
+      ],
+      "included": "Touch prompting · custom-trained styles (LoRA) · custom frames · Mirror app control",
+      "cta": "Bring this to your event",
+      "reels": [
+        "/media/sd-mirror-1-dc2a2b.mp4",
+        "/media/sd-mirror-2-b7bb45.mp4",
+        "/media/sd-mirror-3-14cec0.mp4",
+        "/media/sd-mirror-4-94e333.mp4",
+        "/media/sd-mirror-5-b7df68.mp4"
+      ]
+    },
+    {
+      "id": "booth",
+      "label": "Magic Booth",
+      "title": "Magic\nBooth",
+      "slug": "magic-booth",
+      "desc": "Pose for a branded portrait\nto print or share",
+      "img": "/media/svc-booth-3dd88a.webp",
+      "lead": "Instant branded portraits, directed by our visual system — print or digital, no app needed.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Custom visual worlds & characters",
+          "body": "A look built for the campaign, not a filter pack"
+        },
+        {
+          "n": "02",
+          "label": "Branded booth & interface design",
+          "body": "The physical booth and its screen carry your identity"
+        },
+        {
+          "n": "03",
+          "label": "Print & digital formats",
+          "body": "Take-home prints alongside social-ready exports"
+        }
+      ],
+      "included": "Campaign-aligned prompts · take-home branded souvenir · on-site operator · no app required for guests · local processing available, with no cloud upload required",
+      "cta": "Bring this to your event",
+      "reels": [
+        "/media/sd-booth-1-278aa2.mp4"
+      ],
+      "aliases": [
+        "ai-photo-booth",
+        "magic-photo-booth"
+      ]
+    },
+    {
+      "id": "augart",
+      "label": "Augmented Art",
+      "title": "Augmented\nArt",
+      "desc": "Custom animation mapped\nonto existing artworks",
+      "img": "/media/svc-augart-540e1f.webp",
+      "lead": "We work with artists and curators to animate existing paintings, murals and objects in place. The artwork sets the composition and the limits of the projection.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Paintings",
+          "body": "Existing works animated in register with the canvas"
+        },
+        {
+          "n": "02",
+          "label": "Large-scale murals",
+          "body": "Whole walls brought into motion"
+        },
+        {
+          "n": "03",
+          "label": "Site-specific surfaces",
+          "body": "Animate textures and forms already present in an outdoor artwork"
+        },
+        {
+          "n": "04",
+          "label": "Sculptural forms",
+          "body": "Objects and sculpture mapped in place"
+        }
+      ],
+      "included": "Projection mapping · custom animation per artwork · site/artwork survey · gallery-safe installation",
+      "cta": "Bring your artwork to life",
+      "reels": [
+        "/media/sd-augart-1-4c8a2b.mp4"
+      ]
+    },
+    {
+      "id": "visuals",
+      "label": "Live Visuals",
+      "title": "Live\nVisuals",
+      "desc": "Visuals performed live\nalongside music and movement",
+      "img": "/media/svc-visuals-e6f8ea.webp",
+      "lead": "A visual set performed alongside the act. We cue and shape the imagery in the room as the music and movement unfold.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Live sets",
+          "body": "Visuals cued and performed alongside musicians, DJs or dancers"
+        },
+        {
+          "n": "02",
+          "label": "Sound and movement response",
+          "body": "Audio, gestures or live camera input shape the image during the performance"
+        },
+        {
+          "n": "03",
+          "label": "Show direction",
+          "body": "Develop the visual language with the performers and rehearse the cues in the venue"
+        }
+      ],
+      "included": "Live operation (VJ) · audio/motion-reactive systems · custom visual content · on-site technical setup",
+      "cta": "Bring this to your stage"
+    },
+    {
+      "id": "custom",
+      "label": "Custom Installations",
+      "title": "Custom\nInstallations",
+      "slug": "custom-content",
+      "desc": "Venue-specific commissions,\ndesigned and installed on site",
+      "img": "/media/svc-custom-62ac82.webp",
+      "lead": "We design and install a complete experience around your brief, venue and audience. The space, the visuals and the way people interact are developed together.",
+      "modes": [
+        {
+          "n": "01",
+          "label": "Prototypes",
+          "body": "Fast, real builds to test an idea in the room"
+        },
+        {
+          "n": "02",
+          "label": "One-off installs",
+          "body": "Single-venue pieces designed end to end"
+        },
+        {
+          "n": "03",
+          "label": "Tours & rollouts",
+          "body": "One concept, packaged to travel"
+        }
+      ],
+      "included": "Discovery & feasibility · concept design · build & testing · install, training and support",
+      "cta": "Plan a custom installation",
+      "still": "/media/nfc-01-3cfd1c.webp"
+    }
+  ]
+}

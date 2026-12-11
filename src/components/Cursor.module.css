@@ -1,0 +1,42 @@
+/* prototype .cursor-dot / .cursor-ring (the ring's JS translate replaces its CSS scale) */
+.dot,
+.ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  pointer-events: none;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  background: var(--paper);
+  transition: width 0.2s ease, height 0.2s ease, margin 0.2s ease, opacity 0.2s ease;
+}
+
+.dot.on {
+  opacity: 1;
+}
+
+.dot.hot {
+  width: 5px;
+  height: 5px;
+  margin: -2.5px 0 0 -2.5px;
+}
+
+.ring {
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  transition: opacity 0.25s ease;
+}
+
+.ring.on.hot {
+  opacity: 1;
+}

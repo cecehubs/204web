@@ -1,0 +1,30 @@
+.wall {
+  padding: 0 var(--side-pad);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: calc(24 * var(--px));
+  margin-bottom: calc(48 * var(--px));
+}
+
+.heading h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5.4vw, 78px);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.heading p {
+  font-family: var(--font-mono);
+  font-size: calc(12 * var(--px));
+  color: var(--mono-label);
+}
+
+@media (max-width: 600px) {
+  .heading { display: block; margin-bottom: 36px; }
+  .heading p { margin-top: 16px; }
+}

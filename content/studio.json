@@ -1,0 +1,337 @@
+{
+  "schema": 2,
+  "name": "204",
+  "suffix": "NO-CONTENT",
+  "tag": "Creative technology studio for image, motion & interaction",
+  "logoUrl": "/media/204-white-3445d9.webp",
+  "contact": {
+    "email": "hello@204.ai",
+    "studio": "RnA Studio — R. Ferreira Lapa 12A, 1150-157 Lisboa, Portugal",
+    "instagram": "@204nocontent.ai",
+    "instagramUrl": "https://www.instagram.com/204nocontent.ai/",
+    "linkedin": "204-no-content",
+    "linkedinUrl": "https://www.linkedin.com/company/204-no-content/",
+    "map": {
+      "url": "https://maps.app.goo.gl/j5V4zL4ehRgYzgnL9"
+    }
+  },
+  "heroClips": [
+    {
+      "work": "motel-x",
+      "clip": "/media/feat-motelx-48007f.mp4",
+      "poster": "/media/feat-motelx-0955fe.webp",
+      "title": "Motel X — Vinte Anos",
+      "kind": "Magic Booth",
+      "place": "Lisbon"
+    },
+    {
+      "work": "stand-virtual",
+      "clip": "/media/hero-standv-9e091a.mp4",
+      "poster": "/media/w-standv-30a07c.webp",
+      "title": "Stand Virtual — Fast & Furious Through Lisbon",
+      "kind": "Branded Campaign",
+      "place": "Lisbon"
+    },
+    {
+      "work": "yard-episode",
+      "clip": "/media/sd-vfx-2-dc367a.mp4",
+      "poster": "/media/yrd-02-a97af2.webp",
+      "kind": "Mapping & Live Visuals",
+      "place": "Lisbon"
+    }
+  ],
+  "featured": [
+    {
+      "work": "m-k-ciurlionis-trail-of-angels",
+      "title": "M. K. Čiurlionis\nTrail of Angels",
+      "label": "Animation\n& Film",
+      "poster": "/media/ciur-10-142998.webp",
+      "focus": "50% 30%"
+    },
+    {
+      "work": "motel-x",
+      "title": "Motel X\nVinte Anos",
+      "label": "Magic\nBooth",
+      "poster": "/media/feat-motelx-0955fe.webp",
+      "clip": "/media/feat-motelx-48007f.mp4"
+    },
+    {
+      "work": "alan-watts",
+      "title": "Alan\nWatts",
+      "label": "Archival\nRestoration",
+      "poster": "/media/feat-alanwatts-c79fdb.webp",
+      "focus": "50% 30%"
+    }
+  ],
+  "allWork": {
+    "title": "Other\nProjects",
+    "label": "Selected\nwork",
+    "client": "Various",
+    "year": "2024–26",
+    "poster": "/media/yrd-02-a97af2.webp",
+    "clip": "/media/feat-other-052b2a.mp4"
+  },
+  "process": [
+    {
+      "n": "01",
+      "label": "Discover",
+      "body": "We learn your goals, tone, and audience."
+    },
+    {
+      "n": "02",
+      "label": "Direct",
+      "body": "Human vision leads; AI assists wherever it helps."
+    },
+    {
+      "n": "03",
+      "label": "Build",
+      "body": "We shoot, generate, or construct — on screen or in the room."
+    },
+    {
+      "n": "04",
+      "label": "Deliver",
+      "body": "Shipped, installed, and refined as your story keeps evolving."
+    }
+  ],
+  "practice": [
+    {
+      "n": "01.",
+      "label": "Discover",
+      "body": "A discovery call: understanding the story, audience and goals."
+    },
+    {
+      "n": "02.",
+      "label": "Direct",
+      "body": "Vision and concept: designing the visual and interaction approach."
+    },
+    {
+      "n": "03.",
+      "label": "Build",
+      "body": "Development: building the technology and the experience."
+    },
+    {
+      "n": "04.",
+      "label": "Deliver",
+      "body": "Launch and capture: delivering the installation or content, then documenting and amplifying it."
+    }
+  ],
+  "copy": {
+    "home": {
+      "who": "204.ai is a creative agency working from Zug, Switzerland. We make films and experiences that begin with a human idea, and we collaborate with RnA Studio in Lisbon. We build the tools each story needs, from bringing original voices into new work to giving audiences a hand in what happens next.",
+      "marquee": "Digital Content · Archival Animation · Magic Mirror · Virtual Outfitting"
+    },
+    "closer": {
+      "label": "// let's chat",
+      "title": "Let's bring your\nstory to life",
+      "cta": "Start your project"
+    },
+    "footer": {
+      "blurb": "A creative agency in Zug, Switzerland. We make films, immersive experiences and the tools that bring them to life."
+    },
+    "about": {
+      "lead": "Named after HTTP 204 — No Content: the visitor becomes the content. 204 is a human-first creative technology studio working at the intersection of AI, motion, identity and live environments — translating **human ideas** into responsive worlds."
+    },
+    "contact": {
+      "lead": "The fastest way to start a conversation is a three-line email: who you are, what you're making, and when you need it by. **We read everything** and reply within two working days."
+    },
+    "portfolio": {
+      "lead": "Reels, campaigns, films, mapping and installations\nshot, generated and shaped in Lisbon.",
+      "closer": {
+        "label": "// closing card",
+        "title": "Got something\nin mind?",
+        "cta": "Start a project"
+      }
+    }
+  },
+  "footer": {
+    "address": "R. Ferreira Lapa 12A\n1150-157 Lisboa\nPortugal",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/204nocontent.ai/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/204-no-content/"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@204no-content"
+      }
+    ]
+  },
+  "budgetRanges": [
+    "< 25k",
+    "25–75k",
+    "75–200k",
+    "200k+",
+    "trade"
+  ],
+  "rnaStudioUrl": "https://www.rna-studio.com/",
+  "trustedBy": [
+    {
+      "name": "Alan Watts Organization",
+      "logo": "/media/logo-alanwatts-b7a6d3.webp",
+      "url": "/work/alan-watts",
+      "tier": "lead"
+    },
+    {
+      "name": "KBC",
+      "logo": "/media/kbc-400-9e95b84803.webp",
+      "url": "/work/kbc",
+      "tier": "lead"
+    },
+    {
+      "name": "ZEB",
+      "logo": "/media/logo-zeb-35b6f4.webp",
+      "url": "/work/zeb",
+      "tier": "lead"
+    },
+    {
+      "name": "Standvirtual",
+      "logo": "/media/logo-standvirtual-clean-cd3dc8.webp",
+      "url": "/work/stand-virtual",
+      "tier": "lead"
+    },
+    {
+      "name": "Texas Eclipse",
+      "logo": "/media/logo-eclipse-0cccb8.webp",
+      "url": "/work/texas-eclipse",
+      "tier": "lead"
+    },
+    {
+      "name": "Snackshop",
+      "logo": "/media/logo-wall-snackshop-683c8d.webp",
+      "tier": "featured"
+    },
+    {
+      "name": "MOTELX",
+      "logo": "/media/logo-wall-motelx-430e4d.webp",
+      "url": "/work/motel-x",
+      "tier": "featured"
+    },
+    {
+      "name": "NFC",
+      "logo": "/media/logo-nfc-602094.webp",
+      "url": "/work/nfc",
+      "tier": "featured"
+    },
+    {
+      "name": "BioXYZ",
+      "logo": "/media/logo-wall-bioxyz-f0063c.webp",
+      "url": "/work/bioxyz",
+      "tier": "featured"
+    },
+    {
+      "name": "Hulaween",
+      "logo": "/media/logo-wall-hulaween-4c1a09.webp",
+      "url": "/work/hulaween",
+      "tier": "featured"
+    },
+    {
+      "name": "Viva El Gonzo",
+      "logo": "/media/logo-wall-viva-el-gonzo-a3373a.webp",
+      "url": "https://www.vivaelgonzo.com/",
+      "tier": "featured"
+    },
+    {
+      "name": "YARD",
+      "logo": "/media/logo-yard-0b4004.webp",
+      "url": "/work/yard-episode",
+      "tier": "featured"
+    },
+    {
+      "name": "Lisbon Insiders",
+      "logo": "/media/logo-wall-lisbon-insiders-7a6df9.webp",
+      "url": "/work/lisbon-insiders",
+      "tier": "more"
+    },
+    {
+      "name": "Wines From Another World",
+      "logo": "/media/logo-wall-wines-from-another-world-8bdab0.webp",
+      "url": "/work/wines-from-another-world",
+      "tier": "more"
+    },
+    {
+      "name": "Vagabond",
+      "logo": "/media/logo-wall-vagabond-b8c020.webp",
+      "url": "/work/vagabond",
+      "tier": "more"
+    },
+    {
+      "name": "Rare Effect",
+      "logo": "/media/logo-wall-rare-effect-a74c15.webp",
+      "url": "/work/rare-effect",
+      "tier": "more"
+    },
+    {
+      "name": "Portugal Tech Week",
+      "logo": "/media/logo-techweek-9b34b3.webp",
+      "url": "/work/portugal-tech-week",
+      "tier": "more"
+    },
+    {
+      "name": "Studio 54b",
+      "logo": "/media/logo-wall-studio-54b-412ce8.webp",
+      "url": "/work/studio-54b",
+      "tier": "more"
+    },
+    {
+      "name": "Quincy Jones",
+      "logo": "/media/logo-quincy-6a4e50.webp"
+    },
+    {
+      "name": "Obscura",
+      "logo": "/media/logo-obscura-153846.webp"
+    },
+    {
+      "name": "Barbara Veiga",
+      "logo": "/media/logo-wall-barbara-veiga-c99e37.webp",
+      "url": "/work/surrender-to-nature",
+      "tier": "more"
+    },
+    {
+      "name": "Oddsgate",
+      "logo": "/media/logo-oddsgate-231802.webp",
+      "url": "/work/oddsgate",
+      "tier": "more"
+    },
+    {
+      "name": "Synesthesia",
+      "logo": "/media/logo-synesthesia-bbad13.webp",
+      "url": "/work/synesthesia",
+      "tier": "more"
+    },
+    {
+      "name": "Tkeshii",
+      "logo": "/media/logo-wall-tkeshii-440505.webp",
+      "url": "/work/tkeshii",
+      "tier": "more"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Screenix",
+      "logo": "/media/logo-screenix-solid-8a1edd.webp",
+      "url": "https://screenix.io/",
+      "tier": "featured"
+    },
+    {
+      "name": "Samsung",
+      "logo": "/media/logo-wall-samsung-dcb194.webp",
+      "note": "Spatial signage with Screenix",
+      "url": "https://screenix.io/samsung-spatial-content",
+      "tier": "featured"
+    },
+    {
+      "name": "Taste Labs",
+      "logo": "/media/logo-taste-503614.webp",
+      "url": "https://tastelabs.ai/"
+    },
+    {
+      "name": "Institute for Tomorrow",
+      "logo": "/media/logo-tmrw-43c913.webp",
+      "url": "https://iftomorrow.institute/"
+    }
+  ]
+}

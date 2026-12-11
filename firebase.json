@@ -1,0 +1,126 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "site": "studio204-web",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*"
+    ],
+    "redirects": [
+      {
+        "regex": "^/sentient-space/?$",
+        "destination": "/sentient-studio",
+        "type": 301
+      },
+      {
+        "regex": "^/sentient-space/presentation/?$",
+        "destination": "/sentient-studio/presentation",
+        "type": 301
+      },
+      {
+        "regex": "^/services/ai-photo-booth/?$",
+        "destination": "/services/magic-booth",
+        "type": 301
+      },
+      {
+        "regex": "^/services/archival-preservation/?$",
+        "destination": "/archives",
+        "type": 301
+      },
+      {
+        "regex": "^/services/artistic-style-film/?$",
+        "destination": "/services/animation-film",
+        "type": 301
+      },
+      {
+        "regex": "^/services/branded-work-campaigns/?$",
+        "destination": "/services/branded-campaigns",
+        "type": 301
+      },
+      {
+        "regex": "^/services/digital-archival-preservation/?$",
+        "destination": "/archives",
+        "type": 301
+      },
+      {
+        "regex": "^/services/immersive-mapping/?$",
+        "destination": "/services/vfx-mapping",
+        "type": 301
+      },
+      {
+        "regex": "^/services/magic-photo-booth/?$",
+        "destination": "/services/magic-booth",
+        "type": 301
+      },
+      {
+        "regex": "^/technology/?$",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "regex": "^/work/bioxyz-coin-launch/?$",
+        "destination": "/work/bioxyz",
+        "type": 301
+      },
+      {
+        "regex": "^/work/viva-el-gonzo/?$",
+        "destination": "/work",
+        "type": 301
+      },
+      {
+        "regex": "^/work/wines-around-the-world/?$",
+        "destination": "/work/wines-from-another-world",
+        "type": 301
+      },
+      {
+        "regex": "^/work/zuzalu-grimes/?$",
+        "destination": "/work",
+        "type": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/app-shell.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/media/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "/assets/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "firestore-send-email": "firebase/firestore-send-email@0.2.10"
+  }
+}

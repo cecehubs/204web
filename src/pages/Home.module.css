@@ -1,0 +1,47 @@
+/* prototype .who and .logo-loops */
+.who {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(34 * var(--px));
+  padding: calc(120 * var(--px)) var(--side-pad);
+  text-align: center;
+  background: var(--ink);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.lab {
+  font-family: var(--font-mono);
+  font-size: calc(12 * var(--px));
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--mono-label);
+}
+
+.who p {
+  max-width: 26ch;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.6vw, 58px);
+  line-height: 1.02;
+  text-transform: uppercase;
+  text-wrap: pretty;
+  color: var(--paper);
+}
+
+.who p b {
+  font-weight: 400;
+  color: transparent;
+  -webkit-text-stroke: 1.2px var(--paper);
+}
+
+.logoLoops {
+  display: flex;
+  flex-direction: column;
+  gap: calc(64 * var(--px));
+  padding: calc(96 * var(--px)) 0;
+  overflow: clip;
+  background: var(--ink);
+  border-top: 1px solid var(--line-soft);
+}
+
+:global(#productions), :global(#experiences), :global(#technology) { scroll-margin-top: 90px; }
