@@ -1,8 +1,42 @@
 .full-hero{margin-inline:calc(-1 * var(--side));background:var(--c-black);overflow:clip}
 .full-hero-stage{position:relative;height:min(70vh,720px);min-height:490px}
 #home-hero-poster,#home-hero-video,.full-hero-scrim{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#home-hero-video[hidden]{display:none}
+/* hidden clips stay rendered but transparent: iPad Safari will not start a video that is display:none */
+#home-hero-video{transition:opacity .5s ease}#home-hero-video[hidden]{display:block;opacity:0}
 .full-hero-scrim{background:linear-gradient(180deg,#0009,transparent 58%,#000d)}
+.full-hero-toggle{position:absolute;inset:0;width:100%;background:transparent}
+.full-hero-toggle:focus-visible{outline-offset:-4px}
+.full-hero-toggle span{position:absolute;left:50%;top:70%;translate:-50% -50%;padding:8px 14px;border:1px solid currentColor;border-radius:999px;background:var(--ink);opacity:0}
+.full-hero-toggle:focus-visible span{opacity:1}
+.home-opening { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-opening {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    background: var(--ink);
+    color: var(--paper);
+    pointer-events: none;
+    opacity: 0;
+    animation: home-opening-out 1100ms ease-in-out;
+  }
+  /* the opening shows the same 204 / NO-CONTENT mark as the nav logo */
+  .home-opening-logo {
+    display: block;
+    width: clamp(200px, 30vw, 440px);
+    height: auto;
+  }
+  .full-hero-stage:focus-within .home-opening { visibility: hidden; }
+}
+
+@keyframes home-opening-out {
+  0%, 42% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
 .full-hero-title{position:absolute;top:42px;left:var(--side);right:var(--side)}
 .full-hero-title h1{font-size:clamp(44px,5.6vw,86px);max-width:23ch;line-height:.98}
 .hero-actions{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px;font-family:var(--mono);font-size:var(--t-label);line-height:var(--lh-mono);letter-spacing:var(--ls-label);font-weight:400;text-transform:uppercase}

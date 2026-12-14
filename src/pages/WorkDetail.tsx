@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { type CSSProperties, useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { CaseFrames } from '../components/case/CaseFrames'
 import { VideoLightbox } from '../components/case/VideoLightbox'
@@ -21,6 +21,28 @@ const DOT = ' \u00a0·\u00a0 ' // prototype: `{year} &nbsp;·&nbsp; {kind}`
 const CHAPTERS = ['Brief', 'Idea', 'The moment']
 
 /** /work/:slug — unknown slugs fall through to redirects, then 404 (NotFound owns the head then). */
+/** client logos keep an even visual weight: wide marks get shorter, square ones taller */
+function logoSize(src: string): CSSProperties {
+  const d = imgDims(src)
+  const ar = d.width && d.height ? d.width / d.height : 3
+  const h = Math.round(Math.min(84, Math.max(28, Math.sqrt(5200 / ar))))
+  return { height: `calc(${h} * var(--px))` }
+}
+
+function ArtistLinks({ name }: { name: string }) {
+  const links = CONTENT.studio.artistLinks?.[name]
+  if (!links?.length) return null
+  return (
+    <span className={styles.artistLinks}>
+      {links.map((l) => (
+        <a key={l.url} href={l.url} target="_blank" rel="noopener noreferrer">
+          {l.label} <span aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </span>
+  )
+}
+
 export function WorkDetail() {
   const { slug } = useParams()
   const { works } = CONTENT
@@ -48,6 +70,23 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
   usePauseWhenHidden(clipRef, Boolean(clip))
 
   const still = w.media?.still
+  /* the muted film behind the hero only shows once YouTube says it is playing, so a blocked embed leaves the still in place */
+  const ytRef = useRef<HTMLIFrameElement>(null)
+  const [ytOn, setYtOn] = useState(false)
+  useEffect(() => {
+    setYtOn(false)
+    const onMsg = (e: MessageEvent) => {
+      if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname) || e.source !== ytRef.current?.contentWindow) return
+      try {
+        const d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data
+        if (d?.info?.playerState === 1 || (d?.event === 'onStateChange' && d.info === 1)) setYtOn(true)
+      } catch {
+        /* not a player message */
+      }
+    }
+    addEventListener('message', onMsg)
+    return () => removeEventListener('message', onMsg)
+  }, [w.slug])
   const [yt, ...moreReels] = w.youtube ?? []
   const body = Array.isArray(w.body) ? w.body : w.body ? [w.body] : [w.note]
   const open = (id: string) => {
@@ -94,6 +133,20 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
             style={w.media?.focus ? { objectPosition: w.media.focus } : undefined}
           />
         )}
+        {!clip && yt && ambient && (
+          /* no short clip of our own: the film itself plays muted behind the title; a click opens it with sound */
+          <iframe
+            key={yt}
+            ref={ytRef}
+            className={`${styles.ytBg} ${ytOn ? styles.ytOn : ''}`}
+            onLoad={() => ytRef.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: yt }), '*')}
+            src={`https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&mute=1&loop=1&playlist=${yt}&controls=0&disablekb=1&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`}
+            title=""
+            aria-hidden="true"
+            tabIndex={-1}
+            allow="autoplay; encrypted-media"
+          />
+        )}
         <div className={styles.scrim} />
         {yt && (
           <button type="button" className={styles.play} onClick={() => open(yt)} aria-label={`Play ${w.title} with sound`}>
@@ -127,6 +180,7 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
 
       <section className={`${styles.meta} ${isCase ? styles.metaStory : ''}`}>
         <div className={styles.left} data-reveal>
+          {w.client && w.client !== '—' && (
           <div className={styles.row}>
             <span className={styles.lab}>Client</span>
             <span className={styles.val}>
@@ -135,15 +189,20 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
                   className={styles.logo}
                   src={rendition(w.logo, 320)}
                   {...imgDims(w.logo)}
+                  style={logoSize(w.logo)}
                   alt=""
                   onError={(e) => {
                     e.currentTarget.style.display = 'none'
+                  }}
+                  onLoad={(e) => {
+                    e.currentTarget.style.display = ''
                   }}
                 />
               )}
               {w.client}
             </span>
           </div>
+          )}
           <div className={styles.row}>
             <span className={styles.lab}>Format</span>
             <span className={styles.val}>
@@ -215,7 +274,7 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
               <div className={styles.creditsLab}>Artists involved</div>
               {w.credits.map((c) => (
                 <div key={c.name} className={styles.crow}>
-                  <span className={styles.n}>{c.name}</span>
+                  <span className={styles.n}>{c.name}<ArtistLinks name={c.name} /></span>
                   <span className={styles.r}>{c.role}</span>
                   {c.handle && <span className={styles.h}>{c.handle}</span>}
                 </div>
@@ -225,7 +284,7 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
           {w.collab && (
             <div className={styles.collab}>
               <span className={styles.collabLab}>{w.collab.label}</span>
-              <span className={styles.who}>{w.collab.name}</span>
+              <span className={styles.who}>{w.collab.name}<ArtistLinks name={w.collab.name} /></span>
             </div>
           )}
         </div>
@@ -249,9 +308,14 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
           ))}
           {momentImgs.length > 0 && (
             <div className={styles.momentImgs} data-reveal>
-              {momentImgs.map((src) => (
-                <img key={src} src={rendition(src, 800)} srcSet={`${rendition(src, 800)} 800w, ${src} 1600w`} sizes="50vw" {...imgDims(src)} alt="" loading="lazy" decoding="async" />
-              ))}
+              {momentImgs.map((src) => {
+                /* each photo gets width in proportion to its shape, so the row shares one height and every photo shows whole */
+                const d = imgDims(src)
+                const ar = d.width && d.height ? d.width / d.height : 1.5
+                return (
+                  <img key={src} src={rendition(src, 800)} srcSet={`${rendition(src, 800)} 800w, ${src} 1600w`} sizes="50vw" {...d} alt="" loading="lazy" decoding="async" style={{ flexGrow: ar, aspectRatio: String(ar) }} />
+                )
+              })}
             </div>
           )}
           {moreReels.length > 0 && (
@@ -269,7 +333,10 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
       {frames.length > 0 && (
         <>
           <TitleCard chapter={isCase ? '04. // chapter' : '01. // chapter'} name="The frames" tail={'tight crops\nhard contrast'} />
-          <CaseFrames srcs={frames} />
+          <CaseFrames srcs={frames} ratios={frames.map((f) => {
+            const d = imgDims(f)
+            return d.width && d.height ? d.width / d.height : 0
+          })} />
         </>
       )}
 
@@ -282,7 +349,7 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
                 <div className={styles.creditsLab}>Artists involved</div>
                 {w.credits.map((c) => (
                   <div key={c.name} className={styles.crow}>
-                    <span className={styles.n}>{c.name}</span>
+                    <span className={styles.n}>{c.name}<ArtistLinks name={c.name} /></span>
                     <span className={styles.r}>{c.role}</span>
                     {c.handle && <span className={styles.h}>{c.handle}</span>}
                   </div>
@@ -292,7 +359,7 @@ function CasePage({ work: w, index: i }: { work: Work; index: number }) {
             {w.collab && (
               <div className={styles.collab}>
                 <span className={styles.collabLab}>{w.collab.label}</span>
-                <span className={styles.who}>{w.collab.name}</span>
+                <span className={styles.who}>{w.collab.name}<ArtistLinks name={w.collab.name} /></span>
               </div>
             )}
           </div>
